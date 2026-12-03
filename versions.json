@@ -1,7 +1,14 @@
 {
   "latest": "26.3",
-  "generated": "2026-12-01T15:04:55.734Z",
+  "generated": "2026-12-03T14:32:47.453Z",
   "versions": [
+    {
+      "id": "26.4-rc-1",
+      "type": "snapshot",
+      "previous": "26.4-pre-3",
+      "generated": "2026-12-03T14:32:47.451Z",
+      "releaseTime": "2026-12-03T12:29:10+00:00"
+    },
     {
       "id": "26.4-pre-3",
       "type": "snapshot",
